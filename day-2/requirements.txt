@@ -1,0 +1,6 @@
+langchain-google-genai>=4.3.2
+langchain-community>=0.4.2
+langchain-experimental>=0.4.2
+langgraph>=1.2.10
+python-dotenv>=1.2.2
+tavily-python>=0.7.27

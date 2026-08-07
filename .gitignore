@@ -6,3 +6,14 @@
 *.njsproj
 *.sln
 *.swp
+
+# Python venv and caching
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Sensitive configuration files
+.env
